@@ -10,7 +10,7 @@
 ### CSGOAtse: https://csgoatse.com/#ref=swatwer
 
 # PLAY CSGO HERE AND GET SKINS
-### PvPro: http://bit.ly/2H7RKw8 Play CSGO on this site and win skins with deposit
+### PvPro: http://bit.ly/2H7RKw8 Play CSGO on this site and win skins without deposit
 
 # SITES WORKING AFTER BLOCKTRADE
 ### http://bit.ly/2qDrgrw CODE: swr (Receive USD 0.50 and free bet)
