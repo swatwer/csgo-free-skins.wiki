@@ -28,3 +28,5 @@ You can, in theory, get some pretty valuable skins if you spend enough time on t
 So the next time someone asks you how to get free CSGO skins, just show them this page or one of those sites.
 
 We wish you good luck in the future! GL HF!
+
+# Get more skins at http://swrskin.com
