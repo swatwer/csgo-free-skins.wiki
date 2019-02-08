@@ -6,6 +6,7 @@
 ### Farmskins: http://bit.ly/2vfQgdK CODE: swr (USD 1.00 USD free)
 ### CSGOEmpire: http://bit.ly/2qDrgrw CODE: swr (Receive USD 0.50 and free bet)
 ### CSGO500: https://csgo500.com/rewards CODE: SWR (Earn 1 DOLLAR to play for free)
+### CSGOFast: https://csgofast123.com/#r/fcmt8
 
 # PLAY CSGO HERE AND GET SKINS
 ### PvPro: http://bit.ly/2H7RKw8 Play CSGO on this site and win skins with deposit
